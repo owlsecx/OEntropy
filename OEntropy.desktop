@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OEntropy
+GenericName=Entropy & Randomness Analyzer
+Comment=Measure randomness quality of files, text, byte streams, and cryptographic keys
+Exec=/usr/bin/OEntropy
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OCipher;
+Keywords=entropy;randomness;crypto;analysis;shannon;
+StartupNotify=true

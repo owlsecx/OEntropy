@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oentropy"
+version = "1.0"
+description = "Entropy and randomness analyzer — Shannon entropy, chi-square, Monte Carlo pi, serial correlation, runs test, compression-ratio and bit-level entropy, byte-frequency, bigram heatmap, entropy timeline, hex viewer, compare mode and JSON/TXT/CSV export, with a GUI and headless --file/--text modes"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["entropy", "randomness", "crypto", "analysis", "shannon", "owlsec"]
+classifiers = [
+    "Environment :: X11 Applications",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OEntropy = "oentropy.entry_point:main"
+
+[tool.setuptools]
+packages = ["oentropy"]
