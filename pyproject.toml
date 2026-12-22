@@ -8,7 +8,7 @@ version = "1.0"
 description = "Entropy and randomness analyzer — Shannon entropy, chi-square, Monte Carlo pi, serial correlation, runs test, compression-ratio and bit-level entropy, byte-frequency, bigram heatmap, entropy timeline, hex viewer, compare mode and JSON/TXT/CSV export, with a GUI and headless --file/--text modes"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["entropy", "randomness", "crypto", "analysis", "shannon", "owlsec"]
 classifiers = [
