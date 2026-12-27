@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Category-OCipher-0a0a0a?style=flat-square&labelColor=b30000" alt="Category OCipher"/>
   <img src="https://img.shields.io/badge/License-GPL--3.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-3.0-only"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 2.0.0"/>
 </p>
 
 <p align="center"><a href="https://owlsec.org"><b>owlsec.org</b></a></p>
@@ -25,6 +25,8 @@ OEntropy measures randomness quality of files, text, byte streams, and cryptogra
 
 - Entropy analysis for files and UTF-8 text strings
 - Headless --file / --text modes for pipelines
+- **Batch scan** — `--batch DIR` rates every file in a folder in one table, with
+  `--min-entropy BITS` as a CI gate (exit 2 when a packed/encrypted file is found)
 - JSON report emission for machine-readable results
 - Optional GUI for interactive randomness inspection
 - Useful for spotting encrypted/compressed blobs in artefacts
