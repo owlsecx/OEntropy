@@ -4,7 +4,6 @@ from __future__ import annotations
 from .deps import Path, argparse, json, sys
 from .constants import TOOL_NAME, VERSION
 from .engine import EntropyEngine
-from .gui import OEntropyApp
 from .deps import tk
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -126,9 +125,14 @@ def main():
         return _cli_analyze(data, label, args.json)
 
     try:
+        import tkinter
+        from .gui import OEntropyApp
+    except ImportError as e:
+        raise SystemExit(f'OEntropy: cannot open the window, tkinter/X11 libraries are required ({e})')
+    try:
         app = OEntropyApp()
         app.mainloop()
-    except tk.TclError as ex:
+    except tkinter.TclError as ex:
         print(f"[✘] OEntropy GUI needs a graphical display: {ex}", file=sys.stderr)
         print("    Use --file PATH, --text STR or --batch DIR for command-line mode.", file=sys.stderr)
         return 1
